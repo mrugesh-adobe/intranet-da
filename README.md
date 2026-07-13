@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--intranet-da--mrugesh-adobe.aem.page/
+- Live: https://main--intranet-da--mrugesh-adobe.aem.live/
 
 ## Documentation
 
